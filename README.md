@@ -254,8 +254,6 @@ batocera-services disable ControllerAutoOff
 rm -f /userdata/system/services/ControllerAutoOff
 ```
 
-You can then delete the project directory if you no longer need the scripts or logs. If you previously used v1, also ensure its old controller startup block is no longer in `custom.sh`.
-
 ## ⚠️ Limitations
 
 - Bluetooth gamepads only; USB wired and wireless 2.4 GHz receivers are not supported.
