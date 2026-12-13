@@ -83,24 +83,20 @@ Your folder should look like this:
 
 ```text
 /userdata/system/
-├── custom.sh
 └── controller-auto-off/
     ├── install.sh
-    └── controller-auto-off.py
+    ├── controller-auto-off.py
 ```
 
 The existing `custom.sh` file, if present, stays in the system directory.
 
-### 3. Set the recommended timeout
+### 3. Set the other timeout
 
-To use **3 minutes (180 seconds)**, run:
+To use **5 minutes (300 seconds)**, run:
 
 ```bash
-sed -i 's/^IDLE_TIMEOUT = .*/IDLE_TIMEOUT = 180/' /userdata/system/controller-auto-off/controller-auto-off.py
+sed -i 's/^IDLE_TIMEOUT = .*/IDLE_TIMEOUT = 300/' /userdata/system/controller-auto-off/controller-auto-off.py
 ```
-
-> [!NOTE]
-> The original v2.1 ZIP uses 300 seconds. This command changes it to the recommended 180 seconds.
 
 ### 4. Run the installer
 
@@ -112,9 +108,6 @@ reboot
 ```
 
 The installer registers the `ControllerAutoOff` service, which starts automatically when Batocera boots.
-
-> [!IMPORTANT]
-> If upgrading from an older version that starts the script through `custom.sh`, remove only the old **Controller Auto Power Off** startup block. Keep all RetroFlag commands and other unrelated settings. The v2.1 installer warns about the old command but does not edit this file.
 
 ## ⚙️ Configuration
 
