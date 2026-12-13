@@ -88,9 +88,7 @@ Your folder should look like this:
     ├── controller-auto-off.py
 ```
 
-The existing `custom.sh` file, if present, stays in the system directory.
-
-### 3. Set the other timeout
+### 3. Set other timeout
 
 To use **5 minutes (300 seconds)**, run:
 
