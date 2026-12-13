@@ -13,7 +13,7 @@
 
 A lightweight background service that disconnects inactive Bluetooth gamepads, helping compatible controllers save battery power.
 
-[Installation](#-installation) · [Configuration](#-configuration) · [Testing](#-quick-test) · [Troubleshooting](#-troubleshooting)
+[Installation](#-installation) · [Configuration](#%EF%B8%8F-configuration) · [Testing](#-quick-test) · [Troubleshooting](#%EF%B8%8F-troubleshooting)
 
 </div>
 
