@@ -9,7 +9,7 @@
 ![Bluetooth](https://img.shields.io/badge/Bluetooth-Supported-0082FC?style=for-the-badge&logo=bluetooth&logoColor=white)
 ![Timeout](https://img.shields.io/badge/Recommended_timeout-3_min-16A34A?style=for-the-badge)
 
-**Developed by Heloisa Lima**
+---
 
 A lightweight background service that disconnects inactive Bluetooth gamepads, helping compatible controllers save battery power.
 
@@ -31,6 +31,8 @@ A lightweight background service that disconnects inactive Bluetooth gamepads, h
 - 🪶 Uses Python's standard library only; no extra Python packages.
 - 🔧 Leaves `custom.sh` and existing RetroFlag commands untouched.
 
+---
+
 ## 🔍 How it works
 
 The script monitors the main Linux joystick interface, `/dev/input/js*`, instead of reading every input interface. This avoids continuous motion-sensor or touchpad events from separate interfaces interfering with the inactivity timer.
@@ -50,6 +52,8 @@ bluetoothctl disconnect <CONTROLLER_MAC>
 
 A compatible controller may then enter sleep mode or turn itself off, depending on its firmware.
 
+---
+
 ## 📦 Requirements
 
 | Component | Requirement |
@@ -60,6 +64,8 @@ A compatible controller may then enter sleep mode or turn itself off, depending 
 | System tools | `python3`, `bluetoothctl`, `batocera-services` |
 
 The project was designed around the DualShock 4 on Batocera. Compatibility with other gamepads and hardware configurations may vary.
+
+---
 
 ## 🚀 Installation
 
@@ -107,6 +113,8 @@ reboot
 
 The installer registers the `ControllerAutoOff` service, which starts automatically when Batocera boots.
 
+---
+
 ## ⚙️ Configuration
 
 Open `controller-auto-off.py` and locate the following setting:
@@ -136,6 +144,8 @@ batocera-services start ControllerAutoOff
 
 Your saved configuration remains in place after rebooting Batocera.
 
+---
+
 ## 🧪 Quick test
 
 You can temporarily test a 30-second timeout without changing your saved configuration.
@@ -160,6 +170,8 @@ Press **Ctrl+C** to stop the test, then restore automatic monitoring:
 ```bash
 batocera-services start ControllerAutoOff
 ```
+
+---
 
 ## 📊 Monitoring
 
@@ -187,6 +199,8 @@ Example log (controller address shown for illustration):
 | 🟨 `[WARN]` | A device or Bluetooth operation needs attention. |
 
 Press **Ctrl+C** to close the log viewer without stopping the service.
+
+---
 
 ## 🛠️ Troubleshooting
 
@@ -244,6 +258,8 @@ The script requests Bluetooth disconnection, not a universal physical power-off 
 
 </details>
 
+---
+
 ## 🗑️ Uninstallation
 
 Stop and disable the service, then remove the service registration:
@@ -254,6 +270,8 @@ batocera-services disable ControllerAutoOff
 rm -f /userdata/system/services/ControllerAutoOff
 ```
 
+---
+
 ## ⚠️ Limitations
 
 - Bluetooth gamepads only; USB wired and wireless 2.4 GHz receivers are not supported.
@@ -261,11 +279,13 @@ rm -f /userdata/system/services/ControllerAutoOff
 - Separate motion-sensor and touchpad interfaces are intentionally not monitored.
 - Hardware and Batocera version compatibility must be verified on each target setup.
 
+---
+
 ## 👩‍💻 Developer
 
 **Heloisa Lima**
 
-Controller Auto Power Off — **v2.1 | Clean Code Edition**
+Controller Auto Power Off — **v2.1**
 
 Designed for a simpler and more efficient retro gaming experience.
 
