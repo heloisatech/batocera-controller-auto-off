@@ -7,7 +7,6 @@
 ![Version](https://img.shields.io/badge/Version-2.1-8B5CF6?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Bluetooth](https://img.shields.io/badge/Bluetooth-Supported-0082FC?style=for-the-badge&logo=bluetooth&logoColor=white)
-![Timeout](https://img.shields.io/badge/Recommended_timeout-3_min-16A34A?style=for-the-badge)
 
 ---
 
