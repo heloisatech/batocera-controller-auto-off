@@ -10,7 +10,7 @@
 
 ---
 
-Um serviço leve executado em segundo plano que desconecta controles Bluetooth inativos, ajudando os controles compatíveis a economizar bateria.
+Um serviço leve executado em segundo plano que desconecta controles Bluetooth inativos, economizando bateria.
 
 [Instalação](#-instalação) · [Configuração](#%EF%B8%8F-configuração) · [Teste](#-teste-rápido) · [Solução de problemas](#%EF%B8%8F-solução-de-problemas)
 
@@ -23,7 +23,7 @@ Um serviço leve executado em segundo plano que desconecta controles Bluetooth i
 - 🎮 Detecta automaticamente controles Bluetooth.
 - ⏱️ Monitora a inatividade de cada controle individualmente.
 - 🕹️ Detecta botões, direcionais, gatilhos e alavancas analógicas.
-- 🛡️ Filtra pequenos movimentos das alavancas analógicas e evita a desconexão enquanto os comandos reconhecidos permanecem acionados.
+- 🛡️ Filtra pequenos movimentos dos analógicos e evita a desconexão.
 - 🔄 Detecta novamente os controles quando são reconectados.
 - ⚙️ Inicia automaticamente utilizando o sistema nativo de serviços do Batocera.
 - 📋 Disponibiliza um log de diagnóstico de fácil leitura.
