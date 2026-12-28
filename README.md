@@ -8,6 +8,10 @@
 ![Python](https://img.shields.io/badge/Python-3-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Bluetooth](https://img.shields.io/badge/Bluetooth-Supported-0082FC?style=for-the-badge&logo=bluetooth&logoColor=white)
 
+<br>
+
+[![Português Brasil](https://img.shields.io/badge/Idioma-Portugu%C3%AAs%20BR-009739?style=for-the-badge&logo=googletranslate&logoColor=white)](./README.pt-BR.md)
+
 ---
 
 A lightweight background service that disconnects inactive Bluetooth gamepads, helping compatible controllers save battery power.
